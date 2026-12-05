@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivang Yadav | Portfolio</title>
+<meta name="description" content="Shivang Yadav, B.Tech CSE student working with Python, data analysis and machine learning.">
+<meta property="og:title" content="Shivang Yadav | Portfolio">
+<meta property="og:description" content="Python, data analysis, machine learning and web projects.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232f2018'/%3E%3Ctext x='50' y='66' font-size='46' text-anchor='middle' fill='%23e9dcc9' font-family='Georgia'%3ESY%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="loader" id="loader"><div class="loader-in"><span>Shivang Yadav</span><i></i></div></div>
+<div class="cursor" id="cursor"></div>
+<div class="progress" id="progress"></div>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top">SY<span>.</span></a>
+    <button class="menu" id="menu" aria-expanded="false" aria-label="Menu">Menu</button>
+    <ul class="links" id="links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="px" data-depth="40"><div class="shape s1"></div></div>
+  <div class="px" data-depth="-25"><div class="shape s2"></div></div>
+  <div class="px" data-depth="15"><div class="ring"></div></div>
+  <div class="wrap hero-in">
+    <p class="eyebrow">Hello, I'm Shivang Yadav</p>
+    <h1 id="headline">I turn data into decisions and ideas into working software.</h1>
+    <p class="type">I work with <span id="typed"></span><b class="caret"></b></p>
+    <div class="cta">
+      <a class="btn" href="#projects" data-magnet>View my work</a>
+      <a class="btn ghost" href="#contact" data-magnet>Get in touch</a>
+    </div>
+  </div>
+  <div class="cue" aria-hidden="true"><span></span>Scroll</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<main>
+  <section id="about">
+    <div class="wrap about">
+      <div data-reveal>
+        <p class="label">01 / About</p>
+        <h2>A curious builder, still learning every day.</h2>
+        <p>I'm a third-year B.Tech Computer Science student at Gautam Buddha University. I enjoy using Python to analyse data, build machine learning models and turn them into useful web apps.</p>
+        <p>I have completed a software development internship at Bluestock Fintech and a Deloitte technology job simulation. Right now I am learning React.js and advanced JavaScript, and I am looking for internships where I can grow with a real team.</p>
+      </div>
+      <div data-reveal style="--d:150ms">
+        <div class="stats">
+          <div><b class="count" data-to="5">0</b><span>certificates</span></div>
+          <div><b class="count" data-to="13">0</b><span>ML models compared</span></div>
+          <div><b class="count" data-to="500" data-suffix="+">0</b><span>LinkedIn connections</span></div>
+        </div>
+        <ul class="facts">
+          <li><span>Degree</span>B.Tech, Computer Science</li>
+          <li><span>College</span>Gautam Buddha University</li>
+          <li><span>Graduating</span>2028 (expected)</li>
+          <li><span>Location</span>Greater Noida, India</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="dark">
+    <div class="wrap">
+      <p class="label" data-reveal>02 / Experience</p>
+      <h2 data-reveal>Where I have worked and learned.</h2>
+      <div class="timeline" id="timeline">
+        <article class="tl" data-reveal>
+          <span class="dot"></span>
+          <time>Jan 2026 - Feb 2026</time>
+          <h3>Software Development Engineer Intern</h3>
+          <p class="org">Bluestock Fintech · Remote, part-time</p>
+          <ul>
+            <li>Worked in a group on a machine learning project using Python.</li>
+            <li>Built API data integrations and strengthened teamwork and problem-solving.</li>
+          </ul>
+        </article>
+        <article class="tl" data-reveal>
+          <span class="dot"></span>
+          <time>Jul 2025 - Nov 2025</time>
+          <h3>Technology Job Simulation</h3>
+          <p class="org">Deloitte · Virtual experience on Forage</p>
+          <ul>
+            <li>Used Python for data analysis and Tableau for visualisation.</li>
+            <li>Carried out forensic security checks to keep data accurate and trustworthy.</li>
+          </ul>
+        </article>
+        <article class="tl" data-reveal>
+          <span class="dot"></span>
+          <time>2024 - 2028 (expected)</time>
+          <h3>B.Tech in Computer Science and Engineering</h3>
+          <p class="org">Gautam Buddha University, Greater Noida</p>
+          <ul>
+            <li>Core subjects: Data Structures and Algorithms, Object-Oriented Programming.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <p class="label" data-reveal>03 / Skills</p>
+      <h2 data-reveal>Tools I use.</h2>
+      <div class="skill-groups">
+        <div data-reveal><h3>Languages</h3><div class="chips"><span>Python</span><span>Java</span><span>C++</span><span>JavaScript</span></div></div>
+        <div data-reveal style="--d:80ms"><h3>Web</h3><div class="chips"><span>HTML</span><span>CSS</span><span>Streamlit</span><span class="soon">React.js (learning)</span></div></div>
+        <div data-reveal style="--d:160ms"><h3>Data and ML</h3><div class="chips"><span>SQL</span><span>Tableau</span><span>Pandas</span><span>Scikit-learn</span><span>XGBoost</span></div></div>
+        <div data-reveal style="--d:240ms"><h3>Computer Science</h3><div class="chips"><span>Data Structures &amp; Algorithms</span><span>OOP</span><span>Git &amp; GitHub</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="sand">
+    <div class="wrap">
+      <p class="label" data-reveal>04 / Projects</p>
+      <h2 data-reveal>Something I built.</h2>
+      <article data-reveal>
+        <div class="project tilt">
+          <div class="p-top"><span class="badge">Team project</span><span class="badge alt">Python · Streamlit</span></div>
+          <h3>CardioML: Tele-Cardiology Platform</h3>
+          <p>A web app that predicts heart disease risk from 13 clinical parameters. Patients get an instant AI risk estimate, then can chat with a cardiologist, upload reports and receive a digital prescription. I helped compare 13 ML models on 1,245 cleaned patient records, and the best tree-based models reached about 93-94% accuracy.</p>
+          <div class="p-stats">
+            <div><b class="count" data-to="13">0</b><span>models compared</span></div>
+            <div><b class="count" data-to="1245">0</b><span>patient records</span></div>
+            <div><b class="count" data-to="93" data-suffix="%+">0</b><span>accuracy</span></div>
+          </div>
+          <div class="chips small"><span>Scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>Pandas</span><span>Streamlit</span></div>
+          <p class="note">Educational project, not for real medical diagnosis.</p>
+          <a class="link" href="https://github.com/shivangy1403-hub">View on GitHub &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <div class="wrap">
+      <p class="label" data-reveal>05 / Certificates</p>
+      <h2 data-reveal>Learning, with proof.</h2>
+      <div class="certs">
+        <article data-reveal><div class="cert"><small>Oct 2026</small><h3>AI &amp; ML Foundation</h3><p>Nokia, Telecom Sector Skill Council (TSSC) and Gautam Buddha University</p></div></article>
+        <article data-reveal style="--d:80ms"><div class="cert"><small>Feb 2026</small><h3>Software Development Engineer Internship</h3><p>Bluestock Fintech</p></div></article>
+        <article data-reveal style="--d:160ms"><div class="cert"><small>Nov 2025</small><h3>Technology Job Simulation</h3><p>Deloitte, via Forage</p></div></article>
+        <article data-reveal style="--d:240ms"><div class="cert"><small>Jul 2025</small><h3>SQL for Analyst Project</h3><p>DevTown and Microsoft Student Chapter (MSIT)</p></div></article>
+        <article data-reveal style="--d:320ms"><div class="cert"><small>Jul 2025</small><h3>SQL for Analysts Bootcamp</h3><p>DevTown and Startup India</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="dark">
+    <div class="wrap contact" data-reveal>
+      <p class="label">06 / Contact</p>
+      <h2 class="big">Let's build something together.</h2>
+      <p>Open to internships and entry-level roles in data, machine learning and software development.</p>
+      <div class="cta">
+        <a class="btn light" href="mailto:your.email@gmail.com" data-magnet>Send email</a>
+        <a class="btn ghost-light" href="https://www.linkedin.com/in/shivang-yadav-089008326" data-magnet>LinkedIn</a>
+        <a class="btn ghost-light" href="https://github.com/shivangy1403-hub" data-magnet>GitHub</a>
+        <button class="btn ghost-light" id="copy" type="button" data-magnet>Copy email</button>
+        <span id="copyMsg" role="status"></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; <span id="yr"></span> Shivang Yadav. Built with HTML, CSS and JavaScript.</footer>
+</body>
+</html>
