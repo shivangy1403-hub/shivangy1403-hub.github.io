@@ -5,7 +5,7 @@ const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const fine = matchMedia("(pointer: fine)").matches;
 
 /* ---------- Edit your content here ---------- */
-const EMAIL = "your.email@gmail.com";
+const EMAIL = "shivangy@gmail.com";
 const phrases = ["Python and data analysis", "machine learning models", "SQL and Tableau", "clean, animated websites"];
 const marquee = ["Python", "Data Analysis", "Machine Learning", "SQL", "Tableau", "JavaScript", "HTML & CSS", "Streamlit", "Java", "C++"];
 /* -------------------------------------------- */
